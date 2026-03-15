@@ -1,0 +1,42 @@
+{
+  "scripting": {
+    "primary": "ChatGPT",
+    "alternatives": ["Claude", "Jasper"],
+    "prompt_template": "Write a {word_count}-word engaging script about {topic} with a hook in the first 10 seconds. Style: {style}",
+    "default_word_count": 1500,
+    "default_style": "documentary-style"
+  },
+  "voiceover": {
+    "primary": "ElevenLabs",
+    "alternatives": ["Murf.ai", "Speechify"],
+    "voice_type": "Deep Narration",
+    "quality": "high",
+    "output_format": "mp3"
+  },
+  "visuals": {
+    "images": {
+      "primary": "Midjourney",
+      "prompt_template": "{description}, stylized, high quality, cinematic"
+    },
+    "video_clips": {
+      "primary": "Runway Gen-2",
+      "alternatives": ["Pika"],
+      "prompt_template": "{scene_description}, cinematic, high quality"
+    },
+    "stock_footage": {
+      "sources": ["InVideo", "Pexels", "Pixabay"],
+      "keywords_template": "{topic} {scene_type}"
+    }
+  },
+  "editing": {
+    "primary": "CapCut Desktop",
+    "alternatives": ["InVideo AI", "Pictory"],
+    "auto_match": true,
+    "ken_burns_effect": true
+  },
+  "thumbnails": {
+    "primary": "Canva Magic Media",
+    "alternatives": ["Midjourney"],
+    "style": "click-worthy, bold text, engaging faces/scenes"
+  }
+}

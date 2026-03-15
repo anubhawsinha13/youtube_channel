@@ -1,0 +1,64 @@
+{
+  "niches": [
+    {
+      "name": "AI News & Tools",
+      "cpm_rating": "high",
+      "affiliate_potential": "very_high",
+      "description": "Review new AI software and tools",
+      "target_audience": "tech enthusiasts, professionals",
+      "content_examples": [
+        "Top 10 AI Tools for Productivity",
+        "New ChatGPT Features Explained",
+        "AI Software Review: [Tool Name]"
+      ]
+    },
+    {
+      "name": "True Crime Documentaries",
+      "cpm_rating": "high",
+      "affiliate_potential": "medium",
+      "description": "AI-powered storytelling and atmospheric visuals",
+      "target_audience": "true crime enthusiasts",
+      "content_examples": [
+        "The Mysterious Case of [Case Name]",
+        "Unsolved: [Mystery]",
+        "Crime Stories: [Story]"
+      ]
+    },
+    {
+      "name": "Finance & Investing",
+      "cpm_rating": "very_high",
+      "affiliate_potential": "high",
+      "description": "Explain basic money concepts or market news",
+      "target_audience": "investors, beginners",
+      "content_examples": [
+        "How to Start Investing with $100",
+        "Market News Explained",
+        "Personal Finance Basics"
+      ]
+    },
+    {
+      "name": "History & Biographies",
+      "cpm_rating": "medium",
+      "affiliate_potential": "low",
+      "description": "Animated maps and storytime narration",
+      "target_audience": "history enthusiasts",
+      "content_examples": [
+        "The Rise and Fall of [Historical Figure]",
+        "What Happened to [Company/Event]",
+        "History Explained: [Event]"
+      ]
+    },
+    {
+      "name": "Health & Wellness",
+      "cpm_rating": "high",
+      "affiliate_potential": "medium",
+      "description": "Tips for sleep, diet, or mental health",
+      "target_audience": "health-conscious individuals",
+      "content_examples": [
+        "5 Tips for Better Sleep",
+        "Mental Health Strategies",
+        "Nutrition Basics Explained"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+THUMBNAIL GENERATION PROMPT TEMPLATE
+====================================
+
+THUMBNAIL DESIGN PRINCIPLES:
+- Bold, readable text (even at small sizes)
+- High contrast colors
+- Engaging faces or dramatic scenes
+- Clear focal point
+- Minimal text (3-7 words max)
+
+CANVA MAGIC MEDIA PROMPT:
+-------------------------
+"{SCENE_DESCRIPTION}, {EMOTION}, {STYLE}, high contrast, bold colors, engaging"
+
+Examples:
+- "Surprised businessman looking at phone, dramatic, cinematic, high contrast, bold colors, engaging"
+- "Mysterious dark scene with spotlight, dramatic, cinematic, high contrast, bold colors, engaging"
+- "Confident person explaining, professional, modern, high contrast, bold colors, engaging"
+
+MIDJOURNEY PROMPT:
+-----------------
+"{SCENE_DESCRIPTION}, thumbnail design, bold text overlay, high contrast, {COLOR_SCHEME}, engaging, click-worthy"
+
+TEXT OVERLAY TEMPLATE:
+---------------------
+Title: {MAIN_TITLE} (3-5 words, bold font)
+Subtitle: {SUB_TITLE} (optional, smaller font)
+Call to action: "Watch Now" or "Learn More" (optional)
+
+COLOR SCHEMES BY NICHE:
+----------------------
+- AI News & Tools: Blue/Purple tech gradients
+- True Crime: Dark reds, blacks, dramatic shadows
+- Finance: Green/Gold, professional, trustworthy
+- History: Sepia, vintage, nostalgic
+- Health & Wellness: Calm blues, greens, natural

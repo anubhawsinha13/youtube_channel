@@ -1,0 +1,41 @@
+VISUAL GENERATION PROMPT TEMPLATE
+==================================
+
+For each scene in your script, generate visuals using these templates:
+
+IMAGE GENERATION (Midjourney):
+-----------------------------
+Prompt: {SCENE_DESCRIPTION}, stylized, high quality, cinematic, {MOOD}, {COLOR_PALETTE}
+
+Examples:
+- "90s businessmen with blackberries, stylized, high quality, cinematic, nostalgic, muted colors"
+- "Abandoned office building, stylized, high quality, cinematic, eerie, desaturated"
+- "Tech startup office, stylized, high quality, cinematic, modern, vibrant"
+
+VIDEO CLIP GENERATION (Runway Gen-2 / Pika):
+--------------------------------------------
+Prompt: {ACTION_DESCRIPTION}, cinematic, high quality, {CAMERA_MOVEMENT}, {MOOD}
+
+Examples:
+- "Cell tower at sunset, cinematic, high quality, slow pan, dramatic"
+- "Business meeting in modern office, cinematic, high quality, steady cam, professional"
+- "Time-lapse of city skyline, cinematic, high quality, aerial view, dynamic"
+
+STOCK FOOTAGE KEYWORDS:
+----------------------
+Format: {TOPIC} {SCENE_TYPE} {MOOD}
+
+Examples:
+- "business meeting professional"
+- "technology office modern"
+- "city skyline time-lapse"
+- "person working computer"
+
+VISUAL CUE MAPPING:
+------------------
+For each [VISUAL CUE] in your script, create:
+1. Type: Image/Video/Stock
+2. Description: What should appear
+3. Duration: How long it should be shown
+4. Transition: How it enters/exits
+5. Effect: Any special effects (Ken Burns, zoom, etc.)
